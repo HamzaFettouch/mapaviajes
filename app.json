@@ -1,0 +1,35 @@
+{
+  "expo": {
+    "name": "Mapa Viajes",
+    "slug": "mapaviajes",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "splash": {
+      "backgroundColor": "#0a0f1e"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Usamos tu ubicación para desbloquear las zonas del mapa por las que pasas."
+      }
+    },
+    "android": {
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Usamos tu ubicación para desbloquear las zonas del mapa por las que pasas."
+        }
+      ],
+      "expo-sqlite",
+      "expo-asset"
+    ]
+  }
+}
